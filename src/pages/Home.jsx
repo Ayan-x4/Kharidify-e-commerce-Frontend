@@ -3,6 +3,7 @@ import Hero from '../components/Hero'
 import LatestCollection from '../components/LatestCollection'
 import BestSeller from '../components/Bestseller'
 import OurPolicy from '../components/OurPolicy'
+import NewsLatterbox from '../components/NewsLatterbox'
 
 const Home = () => {
   return (
@@ -11,6 +12,7 @@ const Home = () => {
       <LatestCollection/>
       <BestSeller/>
       <OurPolicy/>
+      <NewsLatterbox/>
     </div>
   )
 }
