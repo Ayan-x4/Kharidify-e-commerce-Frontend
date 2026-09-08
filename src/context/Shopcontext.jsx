@@ -47,10 +47,14 @@ const ShopContextProvider = (props)=>{
     return totalCount
   }
 
-
+  const updateQuantity = async(itemId,size,quantity)=>{
+    let cartData = structuredClone(cartItems)
+    cartData[itemId][size] = quantity
+    setCartItems(cartData)
+  }
  
   const value = {
-    products,currency,delivery_fee,setSearch,search,setShowSearch,showSearch,cartItems,addToCart,getCartCount
+    products,currency,delivery_fee,setSearch,search,setShowSearch,showSearch,cartItems,addToCart,getCartCount,updateQuantity
   }
   return(
     <ShopContext.Provider value={value}>
