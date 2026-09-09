@@ -2,6 +2,7 @@ import React, { useContext, useEffect, useState } from "react";
 import { ShopContext } from "../context/Shopcontext";
 import Title from "../components/Title";
 import { assets } from "../assets/assets";
+import Carttotal from "../components/Carttotal";
 
 const Cart = () => {
   const { products, currency, cartItems ,updateQuantity } = useContext(ShopContext);
@@ -54,6 +55,12 @@ const Cart = () => {
           )
         })
         }
+      </div>
+      <div className="flex justify-end my-20">
+      <div className="w-full sm:w-[450px]">
+      <Carttotal/>
+      </div>
+
       </div>
     </div>
   );
