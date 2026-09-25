@@ -12,6 +12,7 @@ const ShopContextProvider = (props)=>{
   const [showSearch,setShowSearch] = useState(false)
   const [cartItems,setCartItems] = useState({})
   const [products,setProducts] = useState([])
+  const [token,setToken] = useState('')
   const navigate = useNavigate()
   const addToCart = async(itemId,size)=>{
     if(!size){
@@ -96,7 +97,8 @@ const ShopContextProvider = (props)=>{
     setSearch,search,setShowSearch,
     showSearch,cartItems,addToCart,
     getCartCount,updateQuantity,
-    getCartAmount,navigate,backendUrl
+    getCartAmount,navigate,backendUrl,
+    setToken,token
   }
   return(
     <ShopContext.Provider value={value}>
