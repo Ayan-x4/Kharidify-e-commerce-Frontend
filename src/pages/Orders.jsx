@@ -68,7 +68,7 @@ const Orders = () => {
                 <p className="min-w-2 h-2 rounded-full bg-green-500"></p>
                 <p className="text-sm md:text-base">{item.status}</p>
               </div>
-              <button onClick={loadOrderData} className="border px-4 py-2 text-sm font-medium rounded-sm ">Track Oreder</button>
+              <button onClick={loadOrderData} className="border px-4 py-2 text-sm font-medium rounded-sm cursor-pointer active:bg-black active:text-white active:shadow">Track Oreder</button>
             </div>
           </div>
         ))}
